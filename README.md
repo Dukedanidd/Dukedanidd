@@ -49,11 +49,6 @@ I write JS, Python, and whatever the problem needs.
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dukedanidd&show_icons=true&hide_border=true&bg_color=0D1117&title_color=A855F7&icon_color=A855F7&text_color=ffffff&rank_icon=github" width="49%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dukedanidd&layout=compact&hide_border=true&bg_color=0D1117&title_color=A855F7&text_color=ffffff" width="49%" />
-</p>
-
-<p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dukedanidd&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=ffffff&dates=888888" width="60%" />
 </p>
 

@@ -50,7 +50,7 @@ I write JS, Python, and whatever the problem needs.
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dukedanidd&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=ffffff&dates=888888" width="60%" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dukedanidd&hide_border=true&background=0D1117&stroke=A855F7&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=fffff&dates=888888" width="60%" font-color=#ffff />
 </p>
 
 ---

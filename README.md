@@ -16,6 +16,7 @@ I write JS, Python, and whatever the problem needs.
 |---------|-------|--------|
 | [**SudoSports**](https://sudosports.app) | Expo · React Native · Swift · Kotlin | 🟢 Active |
 | [**Natal.ia**](https://oyenatalia.com) | Typescript · Next JS · Landgraph · TailwindCSS · Elevenlabs | 🟢 Active |
+| [**Vuelti**](https://www.vuelticard.com) | Typescript · Next JS · Apple/Google Wallet · TailwindCSS | 🟢 Active |
 
 ---
 
